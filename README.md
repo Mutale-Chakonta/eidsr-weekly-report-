@@ -2,7 +2,7 @@
 
 ## Set Up Manual
 
-Installation and configuration on a Windows laptop
+Installation and configuration on a WindowS
 
 **By:** Mutale Chakonta
 **Date:** November 2026
