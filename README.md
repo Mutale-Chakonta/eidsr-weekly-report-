@@ -2,7 +2,7 @@
 
 ## Set Up Manual
 
-Installation and configuration on a WindowS
+Installation and configuration on Windows
 
 **By:** Mutale Chakonta
 **Date:** November 2026
